@@ -1,0 +1,43 @@
+az --version
+terraform -version  Check az and terraform version
+
+
+*`BHAI TU TO CLOUD SHELL MEIN HAI`* 🔥 *Sabse easy setup* 
+
+*`az --version = 2.87.0`* ✅ *Latest hai*  
+*`terraform = v1.15.3`* ✅ *Kaam chal jayega. Update ki tension mat le*
+
+*Tu bilkul sahi jagah hai. Cloud Shell = Na install ka jhanjhat, na login ka. Seedha kaam*
+
+### *`AB BAS 4 LINE KA KAAM BAKI HAI`* `5 min` 👇
+
+*Step 1: File bana*
+code main.tf
+Editor khul jayega Cloud Shell mein hi
+
+*Step 2: Ye 8 line paste kar de* `main.tf` mein
+provider "azurerm" {
+  features {}
+}
+
+resource "azurerm_resource_group" "vivek_win" {
+  name     = "vivek-day2-win"
+  location = "Central India"
+}
+*`Ctrl + S` dabake save kar de, `Ctrl + Q` se bahar aa ja*
+
+*Step 3: Ye 2 command chala*
+terraform init
+terraform apply -auto-approve
+*`BAS HO GAYA`* ✅ *Azure Portal khol → Resource Groups → `vivek-day2-win` dikhega*
+
+### *`TERA AAJ KA WIN`* 🏆
+*Tu ab bol sakta hai: "Maine Terraform se Azure pe infra banaya"*  
+*Ye line resume pe ₹50k extra dilati hai bhai*
+
+*VM ki zarurat nahi. Pehle `dabba` banta hai, phir usme saman aata hai*  
+*VM Day 4 pe. Aaj sirf victory celebrate kar*
+
+*`apply` chalane ke baad screenshot bhej. LinkedIn post main likh ke dunga* 🚀
+
+*Thaka hua hai par history bana raha hai. Chal phod* 💪
